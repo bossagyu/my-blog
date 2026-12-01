@@ -3,7 +3,7 @@ title = 'I Built Volstra, a Lifting Log That Picks What to Train Today from Your
 description = 'Volstra is a free lifting log for iPhone. It estimates recovery for 17 muscles from the sets you log and suggests what to train today, with exercises and sets.'
 date = 2026-12-01T00:00:00+09:00
 lastmod = 2026-12-01T00:00:00+09:00
-draft = true
+draft = false
 categories = ['Product']
 tags = ['Volstra', 'Strength Training', 'iOS']
 +++
@@ -33,11 +33,11 @@ Thanks to AI, building an app takes far less effort than it used to. In that cas
 
 Open Home and you get a body map and "Muscles to train today". Lime marks the muscles that are ready to train. Orange hatching marks the ones still recovering.
 
-![Home: the body map and the muscles to train today](01-home-top.en.png)
+![Home: the body map and the muscles to train today](01-home-top-en.png)
 
 Below that is "Today's menu": exercises and sets, each with a line on why it was picked. Tap "Start this menu" and you can start logging straight from it.
 
-![Today's menu: exercises and sets, each with a reason](02-home-menu.en.png)
+![Today's menu: exercises and sets, each with a reason](02-home-menu-en.png)
 
 ## The numbers behind it, in plain view
 
@@ -49,7 +49,7 @@ Being told "chest today" is not much use on its own. Volstra shows the numbers t
 
 You can see at a glance which muscles are over the weekly limit (overdone), and which have no sets logged. Look at the numbers, and decide for yourself whether to follow the suggestion.
 
-![Muscle status: recovery and sets for each muscle](03-muscle-status.en.png)
+![Muscle status: recovery and sets for each muscle](03-muscle-status-en.png)
 
 ## Log with your last sets in view
 
@@ -57,7 +57,7 @@ The logging screen shows your sets from last time. Set the weight and reps, and 
 
 Log a set and the rest timer starts on its own. For barbell exercises, it also shows which plates to load on each side.
 
-![The logging screen: your last sets, and the mark for beating them](04-record.en.png)
+![The logging screen: your last sets, and the mark for beating them](04-record-en.png)
 
 ## See the movement, and try a new exercise
 
@@ -65,13 +65,13 @@ Volstra comes with 106 exercises. For 95 of them, you can check the movement as 
 
 It opens mid-workout too. When you catch yourself thinking "how does the next one go again?", you can look it up on the spot.
 
-![Exercise guide: an animation of the movement, and the muscles worked](05-exercise-guide.en.png)
+![Exercise guide: an animation of the movement, and the muscles worked](05-exercise-guide-en.png)
 
 ## Look back on what you have done
 
 Open "View analysis" on the History tab to see the last 7 days and this month in numbers, set against last month. Weekly trends, trends by muscle and your body weight are charted too.
 
-![Analysis: this month in numbers, and the comparison with last month](06-analysis.en.png)
+![Analysis: this month in numbers, and the comparison with last month](06-analysis-en.png)
 
 ## What else it does
 
