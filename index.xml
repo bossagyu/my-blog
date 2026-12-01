@@ -1,4 +1,118 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bossagyu Blog</title><link>https://bossagyu.com/</link><description>Recent content on Bossagyu Blog</description><generator>Hugo -- gohugo.io</generator><language>ja-jp</language><lastBuildDate>Thu, 11 Jun 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://bossagyu.com/index.xml" rel="self" type="application/rss+xml"/><item><title>Milvusのアーキテクチャをわかりやすく解説：4層構成とデータの流れを図解で理解する</title><link>https://bossagyu.com/blog/052-milvus-architecture/</link><pubDate>Thu, 11 Jun 2026 00:00:00 +0900</pubDate><guid>https://bossagyu.com/blog/052-milvus-architecture/</guid><description>&lt;h2 id="概要">概要&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bossagyu Blog</title><link>https://bossagyu.com/</link><description>Recent content on Bossagyu Blog</description><generator>Hugo -- gohugo.io</generator><language>ja-jp</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://bossagyu.com/index.xml" rel="self" type="application/rss+xml"/><item><title>「今日はどこを鍛える？」を回復から決める筋トレ記録アプリ Volstra を作りました</title><link>https://bossagyu.com/blog/053-volstra-workout-log/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate><guid>https://bossagyu.com/blog/053-volstra-workout-log/</guid><description>&lt;h2 id="概要">概要&lt;/h2>
+&lt;p>筋トレの記録アプリ &lt;strong>Volstra&lt;/strong> を作って、App Store で公開しています。iPhone 用で、無料です。&lt;/p>
+&lt;p>Volstra は、記録したセットを筋肉 17 部位ごとに数えて、どこまで回復したかを目安として出します。そのうえで「今日はどこを鍛えるか」と、そのための種目・セット数を提案します。&lt;/p>
+&lt;p>&lt;a class="link" href="https://apps.apple.com/jp/app/id6822727315" target="_blank" rel="noopener"
+>App Store で Volstra を見る&lt;/a>&lt;/p>
+&lt;h2 id="作ったきっかけ">作ったきっかけ&lt;/h2>
+&lt;p>パーソナルジムに通い始めて、筋トレが面白くなりました。ただ、1 人でジムに行くと、すぐに困りました。&lt;/p>
+&lt;ul>
+&lt;li>どの種目が、どこに効くのかが分からない&lt;/li>
+&lt;li>今日は何をやればいいのかを、毎回考えるのが面倒&lt;/li>
+&lt;li>鍛えすぎている所と、ぜんぜん鍛えていない所が、自分では分からない&lt;/li>
+&lt;li>新しい種目をやってみたいけれど、人に教わらないと動きが分からない&lt;/li>
+&lt;/ul>
+&lt;p>記録を付けるアプリはたくさんあります。ただ、いくつか使ってみると、欲しい機能が無かったり、有料だったりする物が多くありました。記録した後に「じゃあ今日はこれをやろう」と決める所も、結局自分で考える必要がありました。&lt;/p>
+&lt;p>いまは AI のおかげで、アプリを作る手間がずいぶん下がっています。それなら、欲しい物は全部自分で作ればいい。そう思って作ったのが Volstra です。&lt;/p>
+&lt;h2 id="今日やる事をアプリが決めてくれる">今日やる事を、アプリが決めてくれる&lt;/h2>
+&lt;p>ホームを開くと、体の図と「今日鍛えるべき部位」が出ます。黄緑は鍛えられる部位、オレンジの斜線は回復中の部位です。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/01-home-top.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/01-home-top_hufdf5cb9a872470ffe913e36c35bfa570_208525_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/01-home-top_hufdf5cb9a872470ffe913e36c35bfa570_208525_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="ホーム。体の図と、今日鍛えるべき部位"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;p>その下に「今日のメニュー」が出ます。種目とセット数に、なぜその種目なのかの一言が付きます。「このメニューで始める」を押せば、そのまま記録を始められます。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/02-home-menu.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/02-home-menu_hu2536c43f6276861cbb998ae121e54d50_210268_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/02-home-menu_hu2536c43f6276861cbb998ae121e54d50_210268_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="今日のメニュー。種目とセット数に理由が付く"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="根拠の数字がそのまま見える">根拠の数字が、そのまま見える&lt;/h2>
+&lt;p>「今日は胸」とだけ言われても、納得できません。Volstra は、提案の根拠になった数字を一緒に見せます。&lt;/p>
+&lt;ul>
+&lt;li>直近 7 日のセット数と、週の目標&lt;/li>
+&lt;li>部位ごとの回復（例: 回復中 57%・あと 10 時間）&lt;/li>
+&lt;li>明日・2 日後・3 日後にどうなるかの目安&lt;/li>
+&lt;/ul>
+&lt;p>週の上限を超えた部位（やりすぎ）と、記録の無い部位が、ひと目で分かります。提案に従うかどうかは、数字を見て自分で決められます。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/03-muscle-status.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/03-muscle-status_hu82fe41198dc7aabe08332b9d5097a42e_254740_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/03-muscle-status_hu82fe41198dc7aabe08332b9d5097a42e_254740_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="部位の状態。回復とセット数が部位ごとに見える"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="記録は前回を見ながら">記録は、前回を見ながら&lt;/h2>
+&lt;p>記録の画面には、前回のセットが出ています。重さと回数を合わせて「記録する」を押すだけです。前回を超えると印が付きます。&lt;/p>
+&lt;p>セットを記録すると、休憩タイマーが自動で始まります。バーベルの種目では、片側に付けるプレートの組み合わせも出ます。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/04-record.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/04-record_hud23f4361029c694a4a8ee06008c03d0c_176232_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/04-record_hud23f4361029c694a4a8ee06008c03d0c_176232_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="記録の画面。前回のセットと、前回超えの印"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="動きが分かるから新しい種目に挑戦できる">動きが分かるから、新しい種目に挑戦できる&lt;/h2>
+&lt;p>種目は 106 種類入っています。そのうち 95 種目は、動きをアニメーションで確かめられます。効く部位と、やり方・ポイントも付いています。&lt;/p>
+&lt;p>記録の途中でも開けるので、「次の種目、どうやるんだっけ」となった時に、その場で見られます。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/05-exercise-guide.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/05-exercise-guide_huebbcde93cd82e88f039e81b6bd220006_190183_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/05-exercise-guide_huebbcde93cd82e88f039e81b6bd220006_190183_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="種目のガイド。動きのアニメーションと、効く部位"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="続けた結果をあとから見る">続けた結果を、あとから見る&lt;/h2>
+&lt;p>履歴タブの「分析を見る」を開くと、直近 7 日と今月のまとめ、先月との比較が見られます。週ごとの推移、部位ごとの推移、体重の推移もグラフで追えます。&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/blog/053-volstra-workout-log/06-analysis.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/blog/053-volstra-workout-log/06-analysis_hu05aabf96053d86616970a3d7d6d9b2ab_177660_480x0_resize_box_3.png 480w, https://bossagyu.com/blog/053-volstra-workout-log/06-analysis_hu05aabf96053d86616970a3d7d6d9b2ab_177660_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="分析。今月のまとめと先月との比較"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="ほかにできる事">ほかにできる事&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>テンプレート&lt;/strong>: いつものメニューに名前を付けて保存し、次回まとめて呼び出せます&lt;/li>
+&lt;li>&lt;strong>自宅の器具&lt;/strong>: 自宅で鍛える日は、持っている器具と設備（ベンチ・懸垂バー・ラック）に合わせたメニューになります&lt;/li>
+&lt;li>&lt;strong>通知&lt;/strong>: 今日のメニューや、鍛えてよくなった部位を、選んだ時刻に知らせます（初めはオフ）&lt;/li>
+&lt;li>&lt;strong>重さの単位&lt;/strong>: kg と lb を切り替えられます&lt;/li>
+&lt;li>&lt;strong>バックアップ&lt;/strong>: 記録をファイルに書き出して、読み込めます&lt;/li>
+&lt;/ul>
+&lt;h2 id="使い始め方">使い始め方&lt;/h2>
+&lt;ul>
+&lt;li>対応: iPhone（iOS 16.4 以上）&lt;/li>
+&lt;li>料金: 無料&lt;/li>
+&lt;li>登録やログインは要りません。入れたら、すぐ使えます&lt;/li>
+&lt;li>電波の届かないジムでも、いつもどおり動きます&lt;/li>
+&lt;li>日本語と英語に対応しています&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a class="link" href="https://apps.apple.com/jp/app/id6822727315" target="_blank" rel="noopener"
+>App Store で Volstra を見る&lt;/a>&lt;/p>
+&lt;p>機能の一覧は、&lt;a class="link" href="https://bossagyu.com/volstra/" >Volstra の紹介ページ&lt;/a>にもまとめています。&lt;/p>
+&lt;h2 id="回復度について">回復度について&lt;/h2>
+&lt;p>回復度は、記録したセットと、そこからの経過時間をもとに計算した目安です。体調・睡眠・栄養などは考慮していません。実際にトレーニングをするかどうかは、ご自身の体と相談して決めてください。&lt;/p></description></item><item><title>Milvusのアーキテクチャをわかりやすく解説：4層構成とデータの流れを図解で理解する</title><link>https://bossagyu.com/blog/052-milvus-architecture/</link><pubDate>Thu, 11 Jun 2026 00:00:00 +0900</pubDate><guid>https://bossagyu.com/blog/052-milvus-architecture/</guid><description>&lt;h2 id="概要">概要&lt;/h2>
 &lt;p>RAG（検索拡張生成）やレコメンドの普及にともない、ベクトルデータベースの代表格である &lt;strong>Milvus&lt;/strong> を採用する機会が増えています。Milvusは「とりあえず使う」だけならSDK経由で簡単に触れますが、本番運用やチューニングの段階になると、内部でデータがどう流れているかを理解しているかどうかで対応力が大きく変わります。&lt;/p>
 &lt;p>本記事では、Milvusのアーキテクチャを公式ドキュメントに基づいて、図解を交えながらわかりやすく解説します。前回の記事「&lt;a class="link" href="https://bossagyu.com/blog/051-ann-basics/" >近似最近傍探索（ANN）入門&lt;/a>」で扱った検索アルゴリズムが、システムとしてどう動くのかという視点でも読めるはずです。&lt;/p>
 &lt;p>なお、本記事は &lt;strong>Milvus 2.6系&lt;/strong> の公式ドキュメント（&lt;a class="link" href="https://milvus.io/docs/architecture_overview.md" target="_blank" rel="noopener"

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Strength Training on Bossagyu Blog</title><link>https://bossagyu.com/en/tags/strength-training/</link><description>Recent content in Strength Training on Bossagyu Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://bossagyu.com/en/tags/strength-training/index.xml" rel="self" type="application/rss+xml"/><item><title>I Built Volstra, a Lifting Log That Picks What to Train Today from Your Recovery</title><link>https://bossagyu.com/en/blog/053-volstra-workout-log/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate><guid>https://bossagyu.com/en/blog/053-volstra-workout-log/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>I built a lifting log called &lt;strong>Volstra&lt;/strong>, and it is out on the App Store. It runs on iPhone, and it is free.&lt;/p>
+&lt;p>Volstra counts the sets you log against each of 17 muscles and estimates how far each one has recovered. Then it suggests what to train today, and the exercises and sets to do it with.&lt;/p>
+&lt;p>&lt;a class="link" href="https://apps.apple.com/app/id6822727315" target="_blank" rel="noopener"
+>View Volstra on the App Store&lt;/a>&lt;/p>
+&lt;h2 id="why-i-built-it">Why I built it&lt;/h2>
+&lt;p>I started going to a personal training gym, and lifting became fun. But as soon as I went to a gym on my own, I got stuck.&lt;/p>
+&lt;ul>
+&lt;li>I did not know which exercise works which muscle&lt;/li>
+&lt;li>Working out what to do today, every single time, was a chore&lt;/li>
+&lt;li>I could not tell which muscles I was overtraining and which I was hardly training at all&lt;/li>
+&lt;li>I wanted to try new exercises, but I could not learn the movement without someone to teach me&lt;/li>
+&lt;/ul>
+&lt;p>There are plenty of apps for logging workouts. But when I tried a few, many of them were missing a feature I wanted, or cost money. And after logging, deciding &amp;ldquo;so this is what I&amp;rsquo;ll do today&amp;rdquo; was still left to me.&lt;/p>
+&lt;p>Thanks to AI, building an app takes far less effort than it used to. In that case, I could just build everything I wanted myself. That thought is how Volstra came about.&lt;/p>
+&lt;h2 id="the-app-decides-what-to-do-today">The app decides what to do today&lt;/h2>
+&lt;p>Open Home and you get a body map and &amp;ldquo;Muscles to train today&amp;rdquo;. Lime marks the muscles that are ready to train. Orange hatching marks the ones still recovering.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/01-home-top-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/01-home-top-en_hu8b053b1ed2b239a568884206b853323c_194439_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/01-home-top-en_hu8b053b1ed2b239a568884206b853323c_194439_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="Home: the body map and the muscles to train today"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;p>Below that is &amp;ldquo;Today&amp;rsquo;s menu&amp;rdquo;: exercises and sets, each with a line on why it was picked. Tap &amp;ldquo;Start this menu&amp;rdquo; and you can start logging straight from it.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/02-home-menu-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/02-home-menu-en_hub5ae9397c2f77bd4c6083dc15983929b_204079_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/02-home-menu-en_hub5ae9397c2f77bd4c6083dc15983929b_204079_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="Today&amp;rsquo;s menu: exercises and sets, each with a reason"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="the-numbers-behind-it-in-plain-view">The numbers behind it, in plain view&lt;/h2>
+&lt;p>Being told &amp;ldquo;chest today&amp;rdquo; is not much use on its own. Volstra shows the numbers the suggestion was made from, right next to it.&lt;/p>
+&lt;ul>
+&lt;li>Sets in the last 7 days, and this week&amp;rsquo;s goal&lt;/li>
+&lt;li>Recovery per muscle (for example, &amp;ldquo;Recovering 57% • 10h left&amp;rdquo;)&lt;/li>
+&lt;li>An estimate of where each muscle will be tomorrow, in 2 days and in 3 days&lt;/li>
+&lt;/ul>
+&lt;p>You can see at a glance which muscles are over the weekly limit (overdone), and which have no sets logged. Look at the numbers, and decide for yourself whether to follow the suggestion.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/03-muscle-status-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/03-muscle-status-en_hu2096d2c2583ceab2259a76e52c4d1996_258144_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/03-muscle-status-en_hu2096d2c2583ceab2259a76e52c4d1996_258144_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="Muscle status: recovery and sets for each muscle"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="log-with-your-last-sets-in-view">Log with your last sets in view&lt;/h2>
+&lt;p>The logging screen shows your sets from last time. Set the weight and reps, and tap &amp;ldquo;Log set&amp;rdquo;. Beat your last sets and you get a mark.&lt;/p>
+&lt;p>Log a set and the rest timer starts on its own. For barbell exercises, it also shows which plates to load on each side.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/04-record-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/04-record-en_hu2d24924ff3b2f3700cc8a34b33d77e2e_183134_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/04-record-en_hu2d24924ff3b2f3700cc8a34b33d77e2e_183134_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="The logging screen: your last sets, and the mark for beating them"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="see-the-movement-and-try-a-new-exercise">See the movement, and try a new exercise&lt;/h2>
+&lt;p>Volstra comes with 106 exercises. For 95 of them, you can check the movement as an animation. The guide also shows the muscles worked, with how-to steps and tips.&lt;/p>
+&lt;p>It opens mid-workout too. When you catch yourself thinking &amp;ldquo;how does the next one go again?&amp;rdquo;, you can look it up on the spot.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/05-exercise-guide-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/05-exercise-guide-en_hu8f2ad005ca2608fdf17f20bc13546cb3_185992_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/05-exercise-guide-en_hu8f2ad005ca2608fdf17f20bc13546cb3_185992_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="Exercise guide: an animation of the movement, and the muscles worked"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="look-back-on-what-you-have-done">Look back on what you have done&lt;/h2>
+&lt;p>Open &amp;ldquo;View analysis&amp;rdquo; on the History tab to see the last 7 days and this month in numbers, set against last month. Weekly trends, trends by muscle and your body weight are charted too.&lt;/p>
+&lt;p>&lt;img src="https://bossagyu.com/en/blog/053-volstra-workout-log/06-analysis-en.png"
+width="644"
+height="1400"
+srcset="https://bossagyu.com/en/blog/053-volstra-workout-log/06-analysis-en_hu4ab13dc1a0591253d362646ac556e69e_190685_480x0_resize_box_3.png 480w, https://bossagyu.com/en/blog/053-volstra-workout-log/06-analysis-en_hu4ab13dc1a0591253d362646ac556e69e_190685_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+alt="Analysis: this month in numbers, and the comparison with last month"
+class="gallery-image"
+data-flex-grow="46"
+data-flex-basis="110px"
+>&lt;/p>
+&lt;h2 id="what-else-it-does">What else it does&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Templates&lt;/strong>: name your usual menu, save it, and pull the whole thing back next time&lt;/li>
+&lt;li>&lt;strong>Home equipment&lt;/strong>: on days you train at home, the menu keeps to what you have, down to the bench, pull-up bar and rack&lt;/li>
+&lt;li>&lt;strong>Notifications&lt;/strong>: today&amp;rsquo;s menu, and muscles that are ready again, at an hour you choose (off until you turn them on)&lt;/li>
+&lt;li>&lt;strong>Weight unit&lt;/strong>: switch between kg and lb&lt;/li>
+&lt;li>&lt;strong>Backup&lt;/strong>: export your records to a file, and import them back&lt;/li>
+&lt;/ul>
+&lt;h2 id="getting-started">Getting started&lt;/h2>
+&lt;ul>
+&lt;li>Runs on: iPhone (iOS 16.4 or later)&lt;/li>
+&lt;li>Price: free&lt;/li>
+&lt;li>No sign-up, no login. Install it and you can use it right away&lt;/li>
+&lt;li>It works the same in a gym with no signal&lt;/li>
+&lt;li>Available in English and Japanese&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a class="link" href="https://apps.apple.com/app/id6822727315" target="_blank" rel="noopener"
+>View Volstra on the App Store&lt;/a>&lt;/p>
+&lt;p>The features are also listed on the &lt;a class="link" href="https://bossagyu.com/volstra/" >Volstra page&lt;/a> (in Japanese).&lt;/p>
+&lt;h2 id="about-the-recovery-figure">About the recovery figure&lt;/h2>
+&lt;p>Recovery is an estimate, calculated from the sets you logged and the time since. It does not account for how you feel, sleep, nutrition and the like. Whether to actually train is a call to make with your own body.&lt;/p></description></item></channel></rss>
