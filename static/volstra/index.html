@@ -45,6 +45,8 @@
     "https://bossagyu.com/volstra/shots/menu.png",
     "https://bossagyu.com/volstra/shots/muscle-status.png",
     "https://bossagyu.com/volstra/shots/record.png",
+    "https://bossagyu.com/volstra/shots/exercise-guide.png",
+    "https://bossagyu.com/volstra/shots/analysis.png",
     "https://bossagyu.com/volstra/shots/progress.png"
   ],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
@@ -60,7 +62,7 @@
    アイコンが黒地にライムのため、ストアとアプリに合わせて単一のダークで通す（ライトは用意しない）
    レイアウト: 1 カラム / 最大 1040px。ヒーローは文章と実機画面の 2 分割、狭まれば縦に積む
    ライムはアプリと同じ位置にだけ置く（主ボタン・データのバーとピル・現在地）。装飾には使わない
-   内容は 1.1.0（2026-11）に合わせてある。文はストアの説明文と揃える */
+   内容は 1.1.1（2026-12）に合わせてある。文はストアの説明文と揃える */
 :root {
   color-scheme: dark;
   --lime:    #CAFF3C;
@@ -348,9 +350,19 @@ footer .wrap { padding-block: 40px 56px; }
         <p>17 部位の回復とセット数。明日・2 日後・3 日後の目安にも切り替えられます。</p>
       </figure>
       <figure class="screen">
-        <div class="shot" style="--src: url('shots/record.png')"><img src="shots/record.png" width="620" height="1348" loading="lazy" alt="「記録」画面。休憩タイマーが残り 1 分 22 秒を表示し、バーベル ベンチプレスの前回の記録 65kg × 8 を見ながら、67.5kg × 8 を記録して「前回超え」の印が付いている"></div>
+        <div class="shot" style="--src: url('shots/record.png')"><img src="shots/record.png" width="620" height="1348" loading="lazy" alt="「記録」画面。休憩タイマーが残り 1 分 21 秒を表示し、バーベル ベンチプレスの前回の記録 65kg × 8 を見ながら、67.5kg × 8 を記録して「前回超え」の印が付いている"></div>
         <h3>記録</h3>
         <p>前回のセットを見ながら入力。前回を超えると印が付き、休憩タイマーは自動で始まります。</p>
+      </figure>
+      <figure class="screen">
+        <div class="shot" style="--src: url('shots/exercise-guide.png')"><img src="shots/exercise-guide.png" width="620" height="1348" loading="lazy" alt="種目のガイド。バーベルを担いでしゃがむバックスクワットの動きの絵の下に、大腿四頭筋・大殿筋など効く部位の一覧と、やり方が表示されている"></div>
+        <h3>種目のガイド</h3>
+        <p>95 種目は、動きをアニメーションで確かめられます。記録の途中でも開けます。</p>
+      </figure>
+      <figure class="screen">
+        <div class="shot" style="--src: url('shots/analysis.png')"><img src="shots/analysis.png" width="620" height="1348" loading="lazy" alt="「分析」画面。11 月のまとめとして時間 3 時間 12 分・総重量 33,413kg・記録した日数 8 日が並び、その下に 10 月と比べた増減が表示されている"></div>
+        <h3>分析</h3>
+        <p>直近 7 日と今月のまとめ、先月との比較。週ごと・部位ごとの推移と、体重の推移も見られます。</p>
       </figure>
       <figure class="screen">
         <div class="shot" style="--src: url('shots/progress.png')"><img src="shots/progress.png" width="620" height="1348" loading="lazy" alt="「種目の推移」画面。バーベル ベンチプレスの最大重量が、3 か月で 55kg から 65kg に伸びたグラフ"></div>
@@ -370,19 +382,21 @@ footer .wrap { padding-block: 40px 56px; }
       <div class="feat"><h3>今日のメニュー</h3><p>種目とセット数を、理由を添えて提案します。そのまま記録を始められます。</p></div>
       <div class="feat"><h3>部位の状態</h3><p>17 部位の回復とセット数。明日・2 日後・3 日後の目安も見られます。</p></div>
       <div class="feat"><h3>セットの記録</h3><p>前回のセットを見ながら入力できます。ウォームアップのセットは自動で判別します。</p></div>
-      <div class="feat"><h3>種目のガイド</h3><p>種目の絵と、やり方・ポイントのガイド（一部の種目を除く）。</p></div>
+      <div class="feat"><h3>種目のガイド</h3><p>種目の絵と、やり方・ポイントのガイド（一部の種目を除く）。95 種目は、動きをアニメーションで確かめられます。ガイドは記録の途中でも開けます。</p></div>
       <div class="feat"><h3>種目ごとのメモ</h3><p>マシンのシートの位置などを残せます。</p></div>
       <div class="feat"><h3>種目ごとの推移</h3><p>最大重量・最多回数・推定 1RM のグラフ。</p></div>
-      <div class="feat"><h3>テンプレート</h3><p>その日のメニューに名前を付けて保存し、次回まとめて呼び出せます。</p></div>
-      <div class="feat"><h3>休憩タイマー</h3><p>セットを記録すると自動で始まります。長さや通知は設定で変えられます。</p></div>
+      <div class="feat"><h3>テンプレート</h3><p>その日のメニューに名前を付けて保存し、次回まとめて呼び出せます。一から作ることも、あとから種目を足す・外す・並べ替えることもできます。</p></div>
+      <div class="feat"><h3>休憩タイマー</h3><p>セットを記録すると自動で始まります。長さや通知は設定で変えられます。長さは種目ごとにも決められます。</p></div>
       <div class="feat"><h3>プレート計算</h3><p>目標重量に対して、片側に何をつけるかを表示します。</p></div>
       <div class="feat"><h3>重さの単位</h3><p>kg と lb を切り替えられます。</p></div>
-      <div class="feat"><h3>自宅の器具</h3><p>自宅で鍛える日は、使える器具に合わせたメニューになります。</p></div>
+      <div class="feat"><h3>自宅の器具</h3><p>自宅で鍛える日は、使える器具と設備（ベンチ・懸垂バー・ラック）に合わせたメニューになります。</p></div>
       <div class="feat"><h3>通知</h3><p>今日のメニューや、鍛えてよくなった部位を、選んだ時刻にお知らせします（初めはオフ）。</p></div>
       <div class="feat"><h3>セットの数え方</h3><p>どのセットも 1 セットとして数えます。設定で、セットごとのきつさ（余裕・やや余裕・きつい）も記録できます。</p></div>
       <div class="feat"><h3>カスタム種目</h3><p>似ている種目からコピーして追加できます。</p></div>
       <div class="feat"><h3>履歴</h3><p>カレンダーと、直近 7 日・直近 4 週の集計。過去の日付への追加や、終えたワークアウトの編集もできます。</p></div>
+      <div class="feat"><h3>分析</h3><p>直近 7 日と今月のまとめ、先月との比較。週ごとの推移、部位ごとの推移、体重の推移も見られます。</p></div>
       <div class="feat"><h3>ワークアウトのまとめ</h3><p>鍛えた部位の図と種目の一覧。画像で共有できます。</p></div>
+      <div class="feat"><h3>消費カロリーの目安</h3><p>体重と時間から計算した目安を、ワークアウトのまとめ・履歴・分析に表示します。心拍は測っていません。</p></div>
       <div class="feat"><h3>バックアップ</h3><p>JSON で書き出し・読み込み。自動バックアップつき。</p></div>
     </div>
   </div>
@@ -425,11 +439,12 @@ footer .wrap { padding-block: 40px 56px; }
   <div class="wrap">
     <ul class="flinks">
       <li><a href="https://apps.apple.com/jp/app/id6822727315">App Store</a></li>
+      <li><a href="/blog/053-volstra-workout-log/">作ったきっかけ（ブログ）</a></li>
       <li><a href="https://bossagyu.github.io/volstra-legal/privacy-policy.html">プライバシーポリシー</a></li>
       <li><a href="https://bossagyu.github.io/volstra-legal/support.html">サポート</a></li>
     </ul>
     <p class="fine">
-      Volstra 1.1 ・ iPhone / iOS 16.4 以上 ・ 日本語・英語対応 ・ 無料<br>
+      Volstra 1.1.1 ・ iPhone / iOS 16.4 以上 ・ 日本語・英語対応 ・ 無料<br>
       © 2026 Kohei Yamamoto
     </p>
   </div>
